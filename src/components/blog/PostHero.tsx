@@ -32,8 +32,6 @@ export default function PostHero({ post }: { post: PostMeta }) {
         {post.title}
       </h1>
 
-      {post.summary && <p className="mb-7 max-w-[62ch] text-[1.02rem] leading-[1.7] text-text-secondary">{post.summary}</p>}
-
       <p className="flex flex-wrap items-center gap-x-4 gap-y-2 font-mono text-[0.72rem] lowercase text-text-muted">
         <time dateTime={post.publishedAtIso}>{post.publishedAt}</time>
         <span aria-hidden="true">·</span>
