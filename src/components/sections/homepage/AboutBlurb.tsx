@@ -1,9 +1,9 @@
 "use client";
 
 import { m, useInView, useReducedMotion } from "framer-motion";
-import Image from "next/image";
 import { useRef } from "react";
 import DocSection, { DocLink } from "@/components/ui/DocSection";
+import ConvergenceIllustration from "@/components/visuals/ConvergenceIllustration";
 import { EASE, SCROLL_REVEAL } from "@/lib/motion";
 
 export default function AboutBlurb() {
@@ -30,19 +30,11 @@ export default function AboutBlurb() {
 
         <m.figure
           initial={{ opacity: 0, scale: reduce ? 1 : 0.98 }}
-          animate={inView ? { opacity: 1, scale: 1 } : { opacity: 0 }}
+          animate={inView ? { opacity: 1, scale: 1 } : { opacity: 0, scale: reduce ? 1 : 0.98 }}
           transition={{ duration: 0.55, ease: EASE, delay: 0.15 }}
           className="relative mx-auto w-full max-w-[13rem] lg:m-0"
         >
-          <div className="relative aspect-square overflow-hidden rounded-[var(--radius-md)] border border-border bg-bg-elevated">
-            <Image
-              src="/muizzy.jpeg"
-              alt="Portrait of Muiz Oyebowale"
-              fill
-              sizes="(min-width: 1024px) 208px, 60vw"
-              className="object-cover grayscale-[20%]"
-            />
-          </div>
+          <ConvergenceIllustration />
           <figcaption className="mt-3 text-center font-mono text-[0.68rem] text-text-muted">@muizzyranking</figcaption>
         </m.figure>
       </div>

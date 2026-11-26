@@ -576,10 +576,92 @@ html.custom-cursor-active svg [role="button"] {
 }
 
 /* ─────────────────────────────────────────────
-   PORTRAIT TREATMENT
+   PORTRAIT TREATMENT & SVG MOTION
 ──────────────────────────────────────────────── */
 .portrait-frame img {
   filter: none;
+}
+
+@keyframes svg-dash-flow {
+  from {
+    stroke-dashoffset: 0;
+  }
+  to {
+    stroke-dashoffset: -361;
+  }
+}
+
+@keyframes svg-conduit-flow {
+  from {
+    stroke-dashoffset: 180;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes svg-breathe {
+  0%,
+  100% {
+    transform: scale(0.94);
+    opacity: 0.45;
+  }
+  50% {
+    transform: scale(1.12);
+    opacity: 0.9;
+  }
+}
+
+@keyframes svg-twinkle {
+  0%,
+  100% {
+    opacity: 0.35;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes svg-orbit-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.svg-dash-flow {
+  animation: svg-dash-flow 7.5s linear infinite;
+}
+
+.svg-conduit-flow {
+  animation: svg-conduit-flow 3.8s linear infinite;
+}
+
+.svg-breathe {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: svg-breathe 4.2s ease-in-out infinite;
+}
+
+.svg-twinkle {
+  animation: svg-twinkle 3.6s ease-in-out infinite;
+}
+
+.svg-orbit-slow {
+  transform-origin: center;
+  animation: svg-orbit-slow 24s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .svg-dash-flow,
+  .svg-conduit-flow,
+  .svg-breathe,
+  .svg-twinkle,
+  .svg-orbit-slow {
+    animation: none;
+  }
 }
 
 /* ─────────────────────────────────────────────

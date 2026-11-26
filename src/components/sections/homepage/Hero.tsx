@@ -8,7 +8,7 @@ import { EASE } from "@/lib/motion";
 // ─── Hero copy — edit me ───
 const HERO = {
   tag: "software engineer",
-  headline: ["I build", "software."],
+  headline: ["I build", "softwares."],
   intro: "Backend, frontend, and every process in between.",
   name: { first: "Muiz", last: "Oyebowale" },
   role: "software engineer",

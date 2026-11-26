@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
+import BeaconMark from "@/components/visuals/BeaconMark";
 import { LINK_ICONS, LINKS } from "@/lib/links";
 import { site } from "@/lib/site";
 
@@ -34,11 +34,7 @@ export default function ProfileCard() {
         {/* profile card */}
         <div className="flex flex-col items-center text-center">
           <div className="portrait-frame relative mb-5">
-            <div aria-hidden="true" className="absolute inset-0 translate-x-1 translate-y-1 rounded-[var(--radius-xl)] border-2 border-accent/50" />
-            <div className="relative size-24 overflow-hidden rounded-[var(--radius-xl)] border border-border bg-bg-elevated">
-              <Image src="/muizzy.jpeg" alt="Muiz Oyebowale" fill sizes="96px" className="object-cover" priority />
-              <div className="portrait-grain" aria-hidden="true" />
-            </div>
+            <BeaconMark />
           </div>
 
           <h1 className="font-display text-[1.65rem] leading-tight font-semibold tracking-[-0.02em] text-text-primary">

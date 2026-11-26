@@ -1,7 +1,7 @@
 "use client";
 
 import { m, useReducedMotion } from "framer-motion";
-import Image from "next/image";
+import CuriosityIllustration from "@/components/visuals/CuriosityIllustration";
 import { EASE } from "@/lib/motion";
 
 const PARAGRAPHS = [
@@ -59,25 +59,14 @@ export default function AboutHero() {
             </div>
           </div>
 
-          {/* Portrait — warm duotone so it belongs to the palette */}
+          {/* Animated architectural & celestial SVG illustration */}
           <m.figure
             initial={reduce ? { opacity: 0 } : { opacity: 0, clipPath: "inset(10% 6% 10% 6% round 24px)" }}
             animate={reduce ? { opacity: 1 } : { opacity: 1, clipPath: "inset(0% 0% 0% 0% round 24px)" }}
             transition={{ duration: 0.85, ease: EASE, delay: 0.3 }}
             className="portrait-frame relative mx-auto w-full max-w-[20rem]"
           >
-            <div className="relative aspect-square overflow-hidden rounded-[var(--radius-xl)] border border-border bg-bg-elevated">
-              <Image
-                src="/muizzy.jpeg"
-                alt="Portrait of Muiz Oyebowale"
-                fill
-                priority
-                sizes="(min-width: 1024px) 20rem, 85vw"
-                className="object-cover"
-                quality={90}
-              />
-              <div className="portrait-grain" aria-hidden="true" />
-            </div>
+            <CuriosityIllustration />
             <figcaption className="mt-4 flex items-center justify-center gap-2 font-mono text-[0.68rem] font-semibold tracking-[0.12em] lowercase text-text-muted">
               <span className="block size-1.5 rounded-full bg-accent" aria-hidden="true" />
               @muizzyranking
