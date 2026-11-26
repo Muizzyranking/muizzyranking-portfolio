@@ -36,7 +36,7 @@ export default function AboutBlurb() {
         >
           <div className="relative aspect-square overflow-hidden rounded-[var(--radius-md)] border border-border bg-bg-elevated">
             <Image
-              src="/muizzy.jpg"
+              src="/muizzy.jpeg"
               alt="Portrait of Muiz Oyebowale"
               fill
               sizes="(min-width: 1024px) 208px, 60vw"

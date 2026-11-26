@@ -68,7 +68,7 @@ export default function AboutHero() {
           >
             <div className="relative aspect-square overflow-hidden rounded-[var(--radius-xl)] border border-border bg-bg-elevated">
               <Image
-                src="/muizzy.jpg"
+                src="/muizzy.jpeg"
                 alt="Portrait of Muiz Oyebowale"
                 fill
                 priority

@@ -36,7 +36,7 @@ export default function ProfileCard() {
           <div className="portrait-frame relative mb-5">
             <div aria-hidden="true" className="absolute inset-0 translate-x-1 translate-y-1 rounded-[var(--radius-xl)] border-2 border-accent/50" />
             <div className="relative size-24 overflow-hidden rounded-[var(--radius-xl)] border border-border bg-bg-elevated">
-              <Image src="/muizzy.jpg" alt="Muiz Oyebowale" fill sizes="96px" className="object-cover" priority />
+              <Image src="/muizzy.jpeg" alt="Muiz Oyebowale" fill sizes="96px" className="object-cover" priority />
               <div className="portrait-grain" aria-hidden="true" />
             </div>
           </div>
